@@ -4,3 +4,13 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
+  - package-ecosystem: "npm"
+    directory: "/scrollcodex-extension"
+    schedule:
+      interval: "weekly"
+  - package-ecosystem: "pip"
+    directories:
+      - "//"
+      - "/scrollverse_portal/deploy"
+    schedule:
+      interval: "weekly"
